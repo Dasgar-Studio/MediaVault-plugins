@@ -1,0 +1,55 @@
+{
+    "updatedAt": "2026-11-24",
+    "plugins": [
+        {
+            "id": "list-transfer",
+            "name": "List Transfer",
+            "version": "1.0.0",
+            "author": "Dasgar Studio",
+            "description": "Easy bulk import and export of your library entries using CSV files, pasted text, or quick row builder.",
+            "icon": "ArrowLeftRight",
+            "slots": [
+                "pluginsView"
+            ],
+            "permissions": [
+                "vault:read",
+                "vault:write",
+                "network:download"
+            ],
+            "downloadUrl": "https://raw.githubusercontent.com/Dasgar-Studio/MediaVault-plugins/main/packages/list-transfer-1.0.0.zip"
+        },
+        {
+            "id": "imdb-scraper",
+            "name": "IMDb Scraper & Auto-Fill",
+            "version": "1.0.0",
+            "author": "Dasgar Studio",
+            "description": "Search IMDb to import titles, fetch ratings, synopses, tags, and download missing covers automatically.",
+            "icon": "Film",
+            "slots": [
+                "pluginsView",
+                "detail"
+            ],
+            "permissions": [
+                "vault:read",
+                "vault:write",
+                "network:download"
+            ],
+            "downloadUrl": "https://raw.githubusercontent.com/Dasgar-Studio/MediaVault-plugins/main/packages/imdb-scraper-1.0.0.zip"
+        },
+        {
+            "id": "vault-stats",
+            "name": "Vault Stats",
+            "version": "1.0.0",
+            "author": "Dasgar Studio",
+            "description": "Visual analytics, interactive status and tag filters, category completion tables, and consumption metrics for your library.",
+            "icon": "BarChart3",
+            "slots": [
+                "pluginsView"
+            ],
+            "permissions": [
+                "vault:read"
+            ],
+            "downloadUrl": "https://raw.githubusercontent.com/Dasgar-Studio/MediaVault-plugins/main/packages/vault-stats-1.0.0.zip"
+        }
+    ]
+}
