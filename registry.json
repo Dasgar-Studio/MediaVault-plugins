@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-28",
     "plugins": [
         {
             "id": "list-transfer",
@@ -21,20 +21,19 @@
         {
             "id": "imdb-scraper",
             "name": "IMDb Scraper & Auto-Fill",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "author": "Dasgar Studio",
-            "description": "Search IMDb to import titles, fetch ratings, synopses, tags, and download missing covers automatically.",
+            "description": "Search IMDb to import titles, apply single-field or full metadata updates, refine categories, and download missing covers automatically.",
             "icon": "Film",
             "slots": [
-                "pluginsView",
-                "detail"
+                "pluginsView"
             ],
             "permissions": [
                 "vault:read",
                 "vault:write",
                 "network:download"
             ],
-            "downloadUrl": "https://raw.githubusercontent.com/Dasgar-Studio/MediaVault-plugins/main/packages/imdb-scraper-1.0.0.zip"
+            "downloadUrl": "https://raw.githubusercontent.com/Dasgar-Studio/MediaVault-plugins/main/packages/imdb-scraper-1.1.0.zip"
         },
         {
             "id": "vault-stats",
